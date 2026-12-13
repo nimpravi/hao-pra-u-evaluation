@@ -35,34 +35,48 @@
 # registered methodology they carry (notably the brisk Q-state feature that
 # run_experiment3.py installs by monkey-patch) cannot be changed without
 # tripping this check. These four lines are not original registrations.
-
+#
 # --- pre-registration documents (added by Amendment A5) ---
-7a1bb429db70e49154832d744275ef186d6273d1465c7b0ad5ec101f88ba6888  preregistrations/EXPERIMENT3_PREREGISTRATION.md
+# RE-PIN (2.0.3): five documents below were edited after their first pin,
+# so their lines failed. Each edit filled in a header line: a registration
+# date under Amendment A5 (commit 353da44; the Experiment 3 document also
+# regained its closing lines there) or the independent-timestamp DOI
+# (commit e76258b). The lines below now pin the current files. Superseded
+# digests, the versions as first committed, retained for audit. For the
+# Study 14 and 15 documents these are also the versions inside the Zenodo
+# deposit 10.5281/zenodo.23444965 (release 2.0.0); see REGISTRATION_RECORDS.md.
+#   7a1bb429db70e49154832d744275ef186d6273d1465c7b0ad5ec101f88ba6888  preregistrations/EXPERIMENT3_PREREGISTRATION.md
+#   a873e8bd083dfd5a4444a3350dc72f2f7c30dd3359dd48083d8b079e6cb5875c  preregistrations/SHIFT_STUDY_PREREGISTRATION.md
+#   a934c2fd62f921dc4df8c834e4e4e55adf238e31d6885596778987467aeef7c6  preregistrations/SWEEP_PREREGISTRATION.md
+#   9322dd9f6ff8f9f1443f5a13215d5af30a95650189751e963087b84196c44e54  preregistrations/PREREGISTRATION_STATIC_EDGE_CONFIRM.md
+#   1dc7793873744c55cecf3dd802ba33f3993820421829ba22b976b9bb0d953a9b  preregistrations/PREREGISTRATION_SHIFT_SYMMETRIC.md
+#
+0ac8e205ee306caffc4d0fa89b8bcf33cec94dff70600d110bdccdc683cd13d5  preregistrations/EXPERIMENT3_PREREGISTRATION.md
 ab95f77d39ec46aa8d6be1be9a6b2d0726ecd6f0c009980676467b02f14710d0  preregistrations/PREREGISTRATION_ABLATION_STUDY.md
 3ee33cdddedf1d3f35425b18b096022ef8c569d12d7c81d97eec52addfcfe5b2  preregistrations/PREREGISTRATION_NESTED_VALIDATION.md
 f6ee621d002fcf83d7e8a9fdc49e4b734046543378ee721048a01bc819ecf1d1  preregistrations/PREREGISTRATION_PPO_STUDY.md
-a873e8bd083dfd5a4444a3350dc72f2f7c30dd3359dd48083d8b079e6cb5875c  preregistrations/SHIFT_STUDY_PREREGISTRATION.md
-a934c2fd62f921dc4df8c834e4e4e55adf238e31d6885596778987467aeef7c6  preregistrations/SWEEP_PREREGISTRATION.md
-9322dd9f6ff8f9f1443f5a13215d5af30a95650189751e963087b84196c44e54  preregistrations/PREREGISTRATION_STATIC_EDGE_CONFIRM.md
-1dc7793873744c55cecf3dd802ba33f3993820421829ba22b976b9bb0d953a9b  preregistrations/PREREGISTRATION_SHIFT_SYMMETRIC.md
-
-
-
+6fd39509f314b410555cb03e1ee1e799d38f1d94694007dc71b355a0c4f9732b  preregistrations/SHIFT_STUDY_PREREGISTRATION.md
+558ec5b7aab1ead461da58da98c083e5d39c8aa47d1237ae3e070a32cb7973ec  preregistrations/SWEEP_PREREGISTRATION.md
+adf9e6030ce91cfdda8af576294e170b6a6b2a4aedc5c8cd898f5a04b86d7396  preregistrations/PREREGISTRATION_STATIC_EDGE_CONFIRM.md
+2c36b6ef95797be71b083b3ff95d8c3eb1082b0c4f4c5d4847b0c0ec1fe9e22b  preregistrations/PREREGISTRATION_SHIFT_SYMMETRIC.md
+#
+#
+#
 # --- Experiment 1: regime sweep ---
 24f20b81ad19edbd522c72596d8526218cd8274a3791679e8af0897accdf3a3d  studies/regime_sweep/hao_pra_u_sim.py
 01e24c4842489d37bcaa5f6793c1bd307ac0693529d29ebd2c83133685705087  studies/regime_sweep/sweep_driver.py
-
+#
 # --- Experiment 2: regime shift ---
 24f20b81ad19edbd522c72596d8526218cd8274a3791679e8af0897accdf3a3d  studies/regime_shift/hao_pra_u_sim.py
 d6ff52e4c0cc3bfbf5fe31997bb0195b1eca6deee24aac4ac57eb0025a45c05f  studies/regime_shift/shift_driver.py
-
+#
 # --- Experiment 3: predictability sweep ---
 24f20b81ad19edbd522c72596d8526218cd8274a3791679e8af0897accdf3a3d  studies/predictability/hao_pra_u_sim.py
 7a845d116d9504383537138ce97bc8725d947914f5d4128e935f1c06b7f237af  studies/predictability/precursor_traffic.py
 f0e1708754d7e93dc4ff5083620ef924ba4b54901e47254073140605498ce666  studies/predictability/run_experiment3.py
-
+#
 # --- Studies 4 to 6:
-
+#
 30bedec85beec3d8952c5abe91ee8a1de7aa2168e41b42ae5ad277684d67d08d  studies/nested_validation/hao_pra_u_sim.py
 210c7b0a6b87f7e6a4c2fed6ea60433ed5498d062a5b40a7e25ce54e1ded363d  studies/nested_validation/nested_driver.py
 30bedec85beec3d8952c5abe91ee8a1de7aa2168e41b42ae5ad277684d67d08d  studies/ppo_study/hao_pra_u_sim.py
@@ -74,7 +88,7 @@ f0e1708754d7e93dc4ff5083620ef924ba4b54901e47254073140605498ce666  studies/predic
 53418a458715c6ca4c6dc8db995670335c135ad8d20ede9713f88315e705500b  studies/nested_validation/analyze_edge_audit.py
 e032fd8ed655d8bc3ca60183178d1253de301b471b28b1ca92a1f9245bf08739  studies/nested_validation/analyze_registered_runs.py
 fed7ee05053cb46a1b751e1e0ae1ec916f4138c9a1ea39fc315e4670ae4eed31  studies/nested_validation/edge_audit_driver.py
-
+#
 # --- Studies 7 to 16: drivers and documents not pinned until now ---
 # Added after the fact, like the DRIVER PINS above: none of these lines is
 # an original registration. The Study 14 to 16 registrations pin only the
@@ -96,19 +110,10 @@ bc92644db52da276438b7d19389227b00d1cd9e405a328a05ae4d80c2a19e112  studies/nested
 ff1f8a35b6e943160757b8d72d81994147814e99c6a5f28987257ba5260878fb  studies/nested_validation/static_oracle_driver.py
 3cd946fec5a1f397f23fd860356eb2a342b2078515d81e3e9cf9acb21c752f68  studies/ppo_study/ppo_budget_driver.py
 564bc8dd01d4150cc6efe1819854f4d1583fa70acf87c63fdd184bdeb5c4fcd7  scripts/analyze_static_edge.py
+# PREREGISTRATION_SHIFT_SYMMETRIC_V2.md as deposited in release 2.0.1
+# (10.5281/zenodo.23459209), before its DOI line was added in 075d6d0:
+#   7b5faeb5e20e2ee2b4651a48b186c80404d6019a16ef3939675643bd3428b218
 69000c23c87d107fd6c3804f71a59a79f591617a4e0928e407f18e195a1ac09e  preregistrations/PREREGISTRATION_SHIFT_SYMMETRIC_V2.md
 894e38134a703075512eecd26b1e2ec9290e626198711d6dda53e26e3e46ff66  preregistrations/AMENDMENT_A1_SHIFT_SYMMETRIC.md
 ad89de381e8f8ea0aad60f9bb766b5ef6b40bd5c46f0b73916c76f50193b765d  preregistrations/AMENDMENT_A2_SHIFT_SYMMETRIC.md
 b525990e48eff514f38fa9fe9e17dc8d96d27f0fde9ab044aba8cfb95a19d9a5  preregistrations/AMENDMENT_A8_DEPOSIT_FORM.md
-
-# --- Known check failures (DECIDE: keep this note, or re-pin) ---
-# sha256sum -c reports FAILED for the five registration documents below.
-# Their pins are of the versions as first committed; later commits edited
-# one line each, a registration date (Amendment A5, commit 353da44; the
-# Experiment 3 document also gained its closing lines there) or the
-# independent-timestamp DOI (commit e76258b). Current digests:
-#   0ac8e205ee306caffc4d0fa89b8bcf33cec94dff70600d110bdccdc683cd13d5  preregistrations/EXPERIMENT3_PREREGISTRATION.md
-#   6fd39509f314b410555cb03e1ee1e799d38f1d94694007dc71b355a0c4f9732b  preregistrations/SHIFT_STUDY_PREREGISTRATION.md
-#   558ec5b7aab1ead461da58da98c083e5d39c8aa47d1237ae3e070a32cb7973ec  preregistrations/SWEEP_PREREGISTRATION.md
-#   adf9e6030ce91cfdda8af576294e170b6a6b2a4aedc5c8cd898f5a04b86d7396  preregistrations/PREREGISTRATION_STATIC_EDGE_CONFIRM.md
-#   2c36b6ef95797be71b083b3ff95d8c3eb1082b0c4f4c5d4847b0c0ec1fe9e22b  preregistrations/PREREGISTRATION_SHIFT_SYMMETRIC.md

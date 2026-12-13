@@ -13,12 +13,10 @@ doi: "10.5281/zenodo.20721049"
 # --- PAPER METADATA (What people will actually cite) ---
 preferred-citation:
   type: article
-  title: "Pre-Registered Evaluation of Learned Slice Orchestration in 6G: A Negative Case Study on Hierarchical Agentic Control"
+  title: "A Pre-Registered Protocol for Evaluating Learned Slice Orchestration, with a Case Study on Learned Reserve Control in 6G"
   authors:
     - family-names: "Hegde"
       given-names: "Praveen"
       orcid: "https://orcid.org/0009-0004-7395-3491"
   year: 2026
-  # Uncomment and fill these in once the paper is published:
-  # journal: "IEEE Transactions on Network and Service Management"
-  # doi: "10.1109/TNSM.XXXX.XXXXXXX"
+  # Add journal and doi here once the paper is published.

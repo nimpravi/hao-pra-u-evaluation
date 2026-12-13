@@ -147,10 +147,11 @@ https://doi.org/10.5281/zenodo.23459209). All files below are in
 | 15: symmetric regime shift | registered, **void** (S0 control failed); kept for the record, no result is drawn from it | `all_windows_symmetric.csv`, `recovery_curves_symmetric.csv`, `tuned_params_shift_symmetric.json` | `shift_symmetric_driver.py` |
 | 16: symmetric regime shift, corrected design | registered | `all_windows_symmetric_v2.csv`, `recovery_curves_symmetric_v2.csv`, `tuned_params_shift_symmetric_v2.json` | `shift_symmetric_v2_driver.py` |
 
-The two `tuned_params_shift_symmetric*.json` files are byte-identical.
-CONFIRM-BEFORE-COMMIT: state here why (for example, if Study 16 reused Study
-15's pre-shift tuning window and seeds unchanged), or delete this paragraph
-if that is not the reason.
+The two `tuned_params_shift_symmetric*.json` files are byte-identical, as
+expected: in both studies tuning sees only intervals 0 to 999 of the same
+seeds, and the Study 16 correction (Amendment A2) changes the forecasts only
+from interval 1000 onward. `shift_symmetric_v2_driver.py` compares the two
+files and reports any difference.
 
 ---
 
@@ -177,8 +178,8 @@ and the archived software.
 **Software (this repository)** — archived on Zenodo:
 
 > Hegde, P. (2026). *Pre-Registered Evaluation of Learned Slice
->  Orchestration in 6G: A Negative Case Study on Hierarchical Agentic
->  Control* [Software]. Zenodo. https://doi.org/10.5281/zenodo.20721049
+>  Orchestration in 6G* [Software]. Zenodo.
+>  https://doi.org/10.5281/zenodo.20721049
 
 
 ## License
